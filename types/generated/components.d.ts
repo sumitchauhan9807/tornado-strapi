@@ -746,6 +746,134 @@ export interface NavigationSubDropdowns extends Struct.ComponentSchema {
   };
 }
 
+export interface PbxPlansPbxPlans extends Struct.ComponentSchema {
+  collectionName: 'components_pbx_plans_pbx_plans';
+  info: {
+    displayName: 'PBX Plans';
+  };
+  attributes: {
+    country: Schema.Attribute.String;
+    flag: Schema.Attribute.String;
+    plan: Schema.Attribute.Component<'pbx-plans.plan', false>;
+  };
+}
+
+export interface PbxPlansPbxPlansComponent extends Struct.ComponentSchema {
+  collectionName: 'components_pbx_plans_pbx_plans_components';
+  info: {
+    displayName: 'Pbx Plans Component';
+  };
+  attributes: {
+    blockHeading: Schema.Attribute.Component<'common.block-heading', false>;
+    plans: Schema.Attribute.Component<'pbx-plans.pbx-plans', true>;
+  };
+}
+
+export interface PbxPlansPlan extends Struct.ComponentSchema {
+  collectionName: 'components_pbx_plans_plans';
+  info: {
+    displayName: 'plan';
+  };
+  attributes: {
+    has_landline: Schema.Attribute.Boolean;
+    landline_mobile_price: Schema.Attribute.String;
+    landline_price: Schema.Attribute.String;
+    minutes_included: Schema.Attribute.String;
+    overage: Schema.Attribute.String;
+    plan_type: Schema.Attribute.Enumeration<
+      ['Starter', 'Growth', 'Business', 'Enterprise']
+    >;
+    price: Schema.Attribute.String;
+  };
+}
+
+export interface PricingBottomCards extends Struct.ComponentSchema {
+  collectionName: 'components_pricing_bottom_cards';
+  info: {
+    displayName: 'bottomCards';
+  };
+  attributes: {
+    heading: Schema.Attribute.String;
+    text: Schema.Attribute.String;
+  };
+}
+
+export interface PricingCliRoutes extends Struct.ComponentSchema {
+  collectionName: 'components_pricing_cli_routes';
+  info: {
+    displayName: 'CLI Routes';
+  };
+  attributes: {
+    blockHeading: Schema.Attribute.Component<'common.block-heading', false>;
+    bottomCards: Schema.Attribute.Component<'pricing.bottom-cards', true>;
+    bottomNote: Schema.Attribute.String;
+    table: Schema.Attribute.Component<'pricing.cli-routes-table', true>;
+  };
+}
+
+export interface PricingCliRoutesTable extends Struct.ComponentSchema {
+  collectionName: 'components_pricing_cli_routes_tables';
+  info: {
+    displayName: 'cliRoutesTable';
+  };
+  attributes: {
+    designation: Schema.Attribute.String;
+    u100_500k: Schema.Attribute.String;
+    u100k: Schema.Attribute.String;
+    u1m: Schema.Attribute.String;
+    u500_1m: Schema.Attribute.String;
+  };
+}
+
+export interface PricingComparisionTable extends Struct.ComponentSchema {
+  collectionName: 'components_pricing_comparision_tables';
+  info: {
+    displayName: 'comparisionTable';
+  };
+  attributes: {
+    business: Schema.Attribute.Component<'pricing.starter', false>;
+    businessPlus: Schema.Attribute.Component<'pricing.starter', false>;
+    enterprise: Schema.Attribute.Component<'pricing.starter', false>;
+    enterprisePlus: Schema.Attribute.Component<'pricing.starter', false>;
+    feature: Schema.Attribute.String;
+    growth: Schema.Attribute.Component<'pricing.starter', false>;
+    starter: Schema.Attribute.Component<'pricing.starter', false>;
+  };
+}
+
+export interface PricingComparisons extends Struct.ComponentSchema {
+  collectionName: 'components_pricing_comparisons';
+  info: {
+    displayName: 'comparisons';
+  };
+  attributes: {};
+}
+
+export interface PricingFeatureComparison extends Struct.ComponentSchema {
+  collectionName: 'components_pricing_feature_comparisons';
+  info: {
+    displayName: 'Feature Comparison';
+  };
+  attributes: {
+    blockHeading: Schema.Attribute.Component<'common.block-heading', false>;
+    comparisionTable: Schema.Attribute.Component<
+      'pricing.comparision-table',
+      true
+    >;
+  };
+}
+
+export interface PricingStarter extends Struct.ComponentSchema {
+  collectionName: 'components_pricing_starters';
+  info: {
+    displayName: 'comparisionTableValue';
+  };
+  attributes: {
+    provided: Schema.Attribute.Boolean;
+    text: Schema.Attribute.String;
+  };
+}
+
 export interface SharedMedia extends Struct.ComponentSchema {
   collectionName: 'components_shared_media';
   info: {
@@ -905,6 +1033,16 @@ declare module '@strapi/strapi' {
       'navigation.links': NavigationLinks;
       'navigation.pre-header': NavigationPreHeader;
       'navigation.sub-dropdowns': NavigationSubDropdowns;
+      'pbx-plans.pbx-plans': PbxPlansPbxPlans;
+      'pbx-plans.pbx-plans-component': PbxPlansPbxPlansComponent;
+      'pbx-plans.plan': PbxPlansPlan;
+      'pricing.bottom-cards': PricingBottomCards;
+      'pricing.cli-routes': PricingCliRoutes;
+      'pricing.cli-routes-table': PricingCliRoutesTable;
+      'pricing.comparision-table': PricingComparisionTable;
+      'pricing.comparisons': PricingComparisons;
+      'pricing.feature-comparison': PricingFeatureComparison;
+      'pricing.starter': PricingStarter;
       'shared.media': SharedMedia;
       'shared.quote': SharedQuote;
       'shared.rich-text': SharedRichText;

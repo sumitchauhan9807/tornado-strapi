@@ -1,0 +1,16 @@
+{
+  "collectionName": "components_pricing_starters",
+  "info": {
+    "displayName": "comparisionTableValue"
+  },
+  "options": {},
+  "attributes": {
+    "text": {
+      "type": "string"
+    },
+    "provided": {
+      "type": "boolean"
+    }
+  },
+  "config": {}
+}

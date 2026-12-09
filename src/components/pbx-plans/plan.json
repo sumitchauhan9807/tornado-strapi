@@ -1,0 +1,67 @@
+{
+  "collectionName": "components_pbx_plans_plans",
+  "info": {
+    "displayName": "plan"
+  },
+  "options": {},
+  "attributes": {
+    "plan_type": {
+      "type": "enumeration",
+      "enum": [
+        "Starter",
+        "Growth",
+        "Business",
+        "Enterprise"
+      ]
+    },
+    "has_landline": {
+      "type": "boolean"
+    },
+    "price": {
+      "type": "string",
+      "conditions": {
+        "visible": {
+          "==": [
+            {
+              "var": "has_landline"
+            },
+            false
+          ]
+        }
+      }
+    },
+    "landline_price": {
+      "type": "string",
+      "conditions": {
+        "visible": {
+          "==": [
+            {
+              "var": "has_landline"
+            },
+            true
+          ]
+        }
+      }
+    },
+    "landline_mobile_price": {
+      "type": "string",
+      "conditions": {
+        "visible": {
+          "==": [
+            {
+              "var": "has_landline"
+            },
+            true
+          ]
+        }
+      }
+    },
+    "minutes_included": {
+      "type": "string"
+    },
+    "overage": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

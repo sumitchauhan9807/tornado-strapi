@@ -906,15 +906,26 @@ export interface ApiPricingPricing extends Struct.SingleTypeSchema {
     draftAndPublish: true;
   };
   attributes: {
+    cliRoutes: Schema.Attribute.Component<'pricing.cli-routes', false>;
     createdAt: Schema.Attribute.DateTime;
     createdBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
       Schema.Attribute.Private;
+    faq: Schema.Attribute.Component<'common.faq', false>;
+    featureComparison: Schema.Attribute.Component<
+      'pricing.feature-comparison',
+      false
+    >;
+    hero: Schema.Attribute.Component<'hero.hero1', false>;
     locale: Schema.Attribute.String & Schema.Attribute.Private;
     localizations: Schema.Attribute.Relation<
       'oneToMany',
       'api::pricing.pricing'
     > &
       Schema.Attribute.Private;
+    pbxPlans: Schema.Attribute.Component<
+      'pbx-plans.pbx-plans-component',
+      false
+    >;
     publishedAt: Schema.Attribute.DateTime;
     updatedAt: Schema.Attribute.DateTime;
     updatedBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &

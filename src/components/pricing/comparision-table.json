@@ -1,0 +1,43 @@
+{
+  "collectionName": "components_pricing_comparision_tables",
+  "info": {
+    "displayName": "comparisionTable"
+  },
+  "options": {},
+  "attributes": {
+    "feature": {
+      "type": "string"
+    },
+    "starter": {
+      "type": "component",
+      "component": "pricing.starter",
+      "repeatable": false
+    },
+    "growth": {
+      "type": "component",
+      "component": "pricing.starter",
+      "repeatable": false
+    },
+    "business": {
+      "type": "component",
+      "component": "pricing.starter",
+      "repeatable": false
+    },
+    "businessPlus": {
+      "type": "component",
+      "component": "pricing.starter",
+      "repeatable": false
+    },
+    "enterprise": {
+      "type": "component",
+      "component": "pricing.starter",
+      "repeatable": false
+    },
+    "enterprisePlus": {
+      "type": "component",
+      "component": "pricing.starter",
+      "repeatable": false
+    }
+  },
+  "config": {}
+}

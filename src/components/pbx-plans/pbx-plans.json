@@ -1,0 +1,21 @@
+{
+  "collectionName": "components_pbx_plans_pbx_plans",
+  "info": {
+    "displayName": "PBX Plans"
+  },
+  "options": {},
+  "attributes": {
+    "country": {
+      "type": "string"
+    },
+    "plan": {
+      "type": "component",
+      "component": "pbx-plans.plan",
+      "repeatable": false
+    },
+    "flag": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

@@ -1,0 +1,28 @@
+{
+  "collectionName": "components_pricing_cli_routes",
+  "info": {
+    "displayName": "CLI Routes"
+  },
+  "options": {},
+  "attributes": {
+    "blockHeading": {
+      "type": "component",
+      "component": "common.block-heading",
+      "repeatable": false
+    },
+    "table": {
+      "type": "component",
+      "component": "pricing.cli-routes-table",
+      "repeatable": true
+    },
+    "bottomCards": {
+      "type": "component",
+      "component": "pricing.bottom-cards",
+      "repeatable": true
+    },
+    "bottomNote": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

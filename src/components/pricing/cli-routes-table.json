@@ -1,0 +1,25 @@
+{
+  "collectionName": "components_pricing_cli_routes_tables",
+  "info": {
+    "displayName": "cliRoutesTable"
+  },
+  "options": {},
+  "attributes": {
+    "designation": {
+      "type": "string"
+    },
+    "u100k": {
+      "type": "string"
+    },
+    "u100_500k": {
+      "type": "string"
+    },
+    "u500_1m": {
+      "type": "string"
+    },
+    "u1m": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

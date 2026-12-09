@@ -10,5 +10,31 @@
     "draftAndPublish": true
   },
   "pluginOptions": {},
-  "attributes": {}
+  "attributes": {
+    "hero": {
+      "type": "component",
+      "component": "hero.hero1",
+      "repeatable": false
+    },
+    "pbxPlans": {
+      "type": "component",
+      "component": "pbx-plans.pbx-plans-component",
+      "repeatable": false
+    },
+    "featureComparison": {
+      "type": "component",
+      "component": "pricing.feature-comparison",
+      "repeatable": false
+    },
+    "faq": {
+      "type": "component",
+      "component": "common.faq",
+      "repeatable": false
+    },
+    "cliRoutes": {
+      "type": "component",
+      "component": "pricing.cli-routes",
+      "repeatable": false
+    }
+  }
 }

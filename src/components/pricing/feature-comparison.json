@@ -1,0 +1,20 @@
+{
+  "collectionName": "components_pricing_feature_comparisons",
+  "info": {
+    "displayName": "Feature Comparison"
+  },
+  "options": {},
+  "attributes": {
+    "blockHeading": {
+      "type": "component",
+      "component": "common.block-heading",
+      "repeatable": false
+    },
+    "comparisionTable": {
+      "type": "component",
+      "component": "pricing.comparision-table",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}

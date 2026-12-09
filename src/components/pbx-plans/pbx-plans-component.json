@@ -1,0 +1,20 @@
+{
+  "collectionName": "components_pbx_plans_pbx_plans_components",
+  "info": {
+    "displayName": "Pbx Plans Component"
+  },
+  "options": {},
+  "attributes": {
+    "blockHeading": {
+      "type": "component",
+      "component": "common.block-heading",
+      "repeatable": false
+    },
+    "plans": {
+      "type": "component",
+      "component": "pbx-plans.pbx-plans",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}
