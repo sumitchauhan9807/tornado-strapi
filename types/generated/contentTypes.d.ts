@@ -967,7 +967,7 @@ export interface ApiProductProduct extends Struct.CollectionTypeSchema {
 export interface ApiTestTest extends Struct.SingleTypeSchema {
   collectionName: 'tests';
   info: {
-    displayName: 'Test';
+    displayName: 'Pricing';
     pluralName: 'tests';
     singularName: 'test';
   };
