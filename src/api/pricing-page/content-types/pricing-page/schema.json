@@ -1,10 +1,9 @@
-
 {
   "kind": "singleType",
   "collectionName": "pricing_pages",
   "info": {
-    "singularName": "tornado-pricing",
-    "pluralName": "tornado-pricings",
+    "singularName": "pricing-page",
+    "pluralName": "pricing-pages",
     "displayName": "Pricing Page"
   },
   "options": {
