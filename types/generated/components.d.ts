@@ -754,7 +754,7 @@ export interface PbxPlansPbxPlans extends Struct.ComponentSchema {
   attributes: {
     country: Schema.Attribute.String;
     flag: Schema.Attribute.String;
-    plan: Schema.Attribute.Component<'pbx-plans.plan', false>;
+    plan: Schema.Attribute.Component<'pbx-plans.plan', true>;
   };
 }
 

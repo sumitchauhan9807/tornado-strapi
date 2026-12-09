@@ -11,7 +11,7 @@
     "plan": {
       "type": "component",
       "component": "pbx-plans.plan",
-      "repeatable": false
+      "repeatable": true
     },
     "flag": {
       "type": "string"
