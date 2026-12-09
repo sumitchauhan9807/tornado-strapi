@@ -895,37 +895,26 @@ export interface ApiNavigationNavigation extends Struct.SingleTypeSchema {
   };
 }
 
-export interface ApiPricingPricing extends Struct.SingleTypeSchema {
-  collectionName: 'pricings';
+export interface ApiPricingPagePricingPage extends Struct.SingleTypeSchema {
+  collectionName: 'pricing_pages';
   info: {
-    displayName: 'Pricing';
-    pluralName: 'pricings';
-    singularName: 'pricing';
+    displayName: 'Pricing Page';
+    pluralName: 'pricing-pages';
+    singularName: 'pricing-page';
   };
   options: {
     draftAndPublish: true;
   };
   attributes: {
-    cliRoutes: Schema.Attribute.Component<'pricing.cli-routes', false>;
     createdAt: Schema.Attribute.DateTime;
     createdBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
       Schema.Attribute.Private;
-    faq: Schema.Attribute.Component<'common.faq', false>;
-    featureComparison: Schema.Attribute.Component<
-      'pricing.feature-comparison',
-      false
-    >;
-    hero: Schema.Attribute.Component<'hero.hero1', false>;
     locale: Schema.Attribute.String & Schema.Attribute.Private;
     localizations: Schema.Attribute.Relation<
       'oneToMany',
-      'api::pricing.pricing'
+      'api::pricing-page.pricing-page'
     > &
       Schema.Attribute.Private;
-    pbxPlans: Schema.Attribute.Component<
-      'pbx-plans.pbx-plans-component',
-      false
-    >;
     publishedAt: Schema.Attribute.DateTime;
     updatedAt: Schema.Attribute.DateTime;
     updatedBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
@@ -1538,7 +1527,7 @@ declare module '@strapi/strapi' {
       'api::home.home': ApiHomeHome;
       'api::industrie.industrie': ApiIndustrieIndustrie;
       'api::navigation.navigation': ApiNavigationNavigation;
-      'api::pricing.pricing': ApiPricingPricing;
+      'api::pricing-page.pricing-page': ApiPricingPagePricingPage;
       'api::product.product': ApiProductProduct;
       'api::timezone.timezone': ApiTimezoneTimezone;
       'plugin::content-releases.release': PluginContentReleasesRelease;
