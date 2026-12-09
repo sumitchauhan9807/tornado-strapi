@@ -14,47 +14,14 @@
         "Enterprise"
       ]
     },
-    "has_landline": {
-      "type": "boolean"
-    },
     "price": {
-      "type": "string",
-      "conditions": {
-        "visible": {
-          "==": [
-            {
-              "var": "has_landline"
-            },
-            false
-          ]
-        }
-      }
+      "type": "string"
     },
     "landline_price": {
-      "type": "string",
-      "conditions": {
-        "visible": {
-          "==": [
-            {
-              "var": "has_landline"
-            },
-            true
-          ]
-        }
-      }
+      "type": "string"
     },
     "landline_mobile_price": {
-      "type": "string",
-      "conditions": {
-        "visible": {
-          "==": [
-            {
-              "var": "has_landline"
-            },
-            true
-          ]
-        }
-      }
+      "type": "string"
     },
     "minutes_included": {
       "type": "string"

@@ -754,6 +754,9 @@ export interface PbxPlansPbxPlans extends Struct.ComponentSchema {
   attributes: {
     country: Schema.Attribute.String;
     flag: Schema.Attribute.String;
+    has_landline: Schema.Attribute.Boolean &
+      Schema.Attribute.Required &
+      Schema.Attribute.DefaultTo<false>;
     plan: Schema.Attribute.Component<'pbx-plans.plan', true>;
   };
 }
@@ -775,7 +778,6 @@ export interface PbxPlansPlan extends Struct.ComponentSchema {
     displayName: 'plan';
   };
   attributes: {
-    has_landline: Schema.Attribute.Boolean;
     landline_mobile_price: Schema.Attribute.String;
     landline_price: Schema.Attribute.String;
     minutes_included: Schema.Attribute.String;
