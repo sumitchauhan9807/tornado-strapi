@@ -964,6 +964,31 @@ export interface ApiProductProduct extends Struct.CollectionTypeSchema {
   };
 }
 
+export interface ApiTestTest extends Struct.SingleTypeSchema {
+  collectionName: 'tests';
+  info: {
+    displayName: 'Test';
+    pluralName: 'tests';
+    singularName: 'test';
+  };
+  options: {
+    draftAndPublish: true;
+  };
+  attributes: {
+    createdAt: Schema.Attribute.DateTime;
+    createdBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
+      Schema.Attribute.Private;
+    locale: Schema.Attribute.String & Schema.Attribute.Private;
+    localizations: Schema.Attribute.Relation<'oneToMany', 'api::test.test'> &
+      Schema.Attribute.Private;
+    name: Schema.Attribute.String;
+    publishedAt: Schema.Attribute.DateTime;
+    updatedAt: Schema.Attribute.DateTime;
+    updatedBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
+      Schema.Attribute.Private;
+  };
+}
+
 export interface ApiTimezoneTimezone extends Struct.CollectionTypeSchema {
   collectionName: 'timezones';
   info: {
@@ -1557,6 +1582,7 @@ declare module '@strapi/strapi' {
       'api::navigation.navigation': ApiNavigationNavigation;
       'api::pricing-page.pricing-page': ApiPricingPagePricingPage;
       'api::product.product': ApiProductProduct;
+      'api::test.test': ApiTestTest;
       'api::timezone.timezone': ApiTimezoneTimezone;
       'api::tornado-pricing.tornado-pricing': ApiTornadoPricingTornadoPricing;
       'plugin::content-releases.release': PluginContentReleasesRelease;
