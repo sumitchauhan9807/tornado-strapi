@@ -61,6 +61,10 @@
     },
     "overage": {
       "type": "string"
+    },
+    "plus": {
+      "type": "boolean",
+      "default": false
     }
   },
   "config": {}

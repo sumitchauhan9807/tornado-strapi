@@ -783,6 +783,7 @@ export interface PbxPlansPlan extends Struct.ComponentSchema {
     plan_type: Schema.Attribute.Enumeration<
       ['Starter', 'Growth', 'Business', 'Enterprise']
     >;
+    plus: Schema.Attribute.Boolean & Schema.Attribute.DefaultTo<false>;
     price: Schema.Attribute.String;
   };
 }
