@@ -895,33 +895,6 @@ export interface ApiNavigationNavigation extends Struct.SingleTypeSchema {
   };
 }
 
-export interface ApiPricingPagePricingPage extends Struct.SingleTypeSchema {
-  collectionName: 'pricing_pages';
-  info: {
-    displayName: 'Pricing Page';
-    pluralName: 'pricing-pages';
-    singularName: 'pricing-page';
-  };
-  options: {
-    draftAndPublish: true;
-  };
-  attributes: {
-    createdAt: Schema.Attribute.DateTime;
-    createdBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
-      Schema.Attribute.Private;
-    locale: Schema.Attribute.String & Schema.Attribute.Private;
-    localizations: Schema.Attribute.Relation<
-      'oneToMany',
-      'api::pricing-page.pricing-page'
-    > &
-      Schema.Attribute.Private;
-    publishedAt: Schema.Attribute.DateTime;
-    updatedAt: Schema.Attribute.DateTime;
-    updatedBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
-      Schema.Attribute.Private;
-  };
-}
-
 export interface ApiProductProduct extends Struct.CollectionTypeSchema {
   collectionName: 'products';
   info: {
@@ -978,10 +951,18 @@ export interface ApiTestTest extends Struct.SingleTypeSchema {
     createdAt: Schema.Attribute.DateTime;
     createdBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
       Schema.Attribute.Private;
+    featureComparison: Schema.Attribute.Component<
+      'pricing.feature-comparison',
+      false
+    >;
+    hero: Schema.Attribute.Component<'hero.hero1', true>;
     locale: Schema.Attribute.String & Schema.Attribute.Private;
     localizations: Schema.Attribute.Relation<'oneToMany', 'api::test.test'> &
       Schema.Attribute.Private;
-    name: Schema.Attribute.String;
+    pbxPlans: Schema.Attribute.Component<
+      'pbx-plans.pbx-plans-component',
+      false
+    >;
     publishedAt: Schema.Attribute.DateTime;
     updatedAt: Schema.Attribute.DateTime;
     updatedBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
@@ -1022,34 +1003,6 @@ export interface ApiTimezoneTimezone extends Struct.CollectionTypeSchema {
     slug: Schema.Attribute.String &
       Schema.Attribute.Required &
       Schema.Attribute.Unique;
-    updatedAt: Schema.Attribute.DateTime;
-    updatedBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
-      Schema.Attribute.Private;
-  };
-}
-
-export interface ApiTornadoPricingTornadoPricing
-  extends Struct.SingleTypeSchema {
-  collectionName: 'tornado_pricings';
-  info: {
-    displayName: 'Tornado Pricing';
-    pluralName: 'tornado-pricings';
-    singularName: 'tornado-pricing';
-  };
-  options: {
-    draftAndPublish: true;
-  };
-  attributes: {
-    createdAt: Schema.Attribute.DateTime;
-    createdBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
-      Schema.Attribute.Private;
-    locale: Schema.Attribute.String & Schema.Attribute.Private;
-    localizations: Schema.Attribute.Relation<
-      'oneToMany',
-      'api::tornado-pricing.tornado-pricing'
-    > &
-      Schema.Attribute.Private;
-    publishedAt: Schema.Attribute.DateTime;
     updatedAt: Schema.Attribute.DateTime;
     updatedBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
       Schema.Attribute.Private;
@@ -1580,11 +1533,9 @@ declare module '@strapi/strapi' {
       'api::home.home': ApiHomeHome;
       'api::industrie.industrie': ApiIndustrieIndustrie;
       'api::navigation.navigation': ApiNavigationNavigation;
-      'api::pricing-page.pricing-page': ApiPricingPagePricingPage;
       'api::product.product': ApiProductProduct;
       'api::test.test': ApiTestTest;
       'api::timezone.timezone': ApiTimezoneTimezone;
-      'api::tornado-pricing.tornado-pricing': ApiTornadoPricingTornadoPricing;
       'plugin::content-releases.release': PluginContentReleasesRelease;
       'plugin::content-releases.release-action': PluginContentReleasesReleaseAction;
       'plugin::i18n.locale': PluginI18NLocale;

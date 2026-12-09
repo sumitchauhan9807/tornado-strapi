@@ -11,8 +11,20 @@
   },
   "pluginOptions": {},
   "attributes": {
-    "name": {
-      "type": "string"
+    "hero": {
+      "type": "component",
+      "component": "hero.hero1",
+      "repeatable": true
+    },
+    "pbxPlans": {
+      "type": "component",
+      "component": "pbx-plans.pbx-plans-component",
+      "repeatable": false
+    },
+    "featureComparison": {
+      "type": "component",
+      "component": "pricing.feature-comparison",
+      "repeatable": false
     }
   }
 }
