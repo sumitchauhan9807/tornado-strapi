@@ -25,6 +25,24 @@
       "type": "component",
       "component": "pricing.feature-comparison",
       "repeatable": false
+    },
+    "cta": {
+      "type": "component",
+      "component": "pricing.cta",
+      "repeatable": false
+    },
+    "cliRoutes": {
+      "type": "component",
+      "component": "pricing.cli-routes",
+      "repeatable": false
+    },
+    "content": {
+      "type": "dynamiczone",
+      "components": [
+        "common.faq",
+        "common.contact-form",
+        "pricing.pricing-grid"
+      ]
     }
   }
 }

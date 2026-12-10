@@ -948,9 +948,14 @@ export interface ApiTestTest extends Struct.SingleTypeSchema {
     draftAndPublish: true;
   };
   attributes: {
+    cliRoutes: Schema.Attribute.Component<'pricing.cli-routes', false>;
+    content: Schema.Attribute.DynamicZone<
+      ['common.faq', 'common.contact-form', 'pricing.pricing-grid']
+    >;
     createdAt: Schema.Attribute.DateTime;
     createdBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
       Schema.Attribute.Private;
+    cta: Schema.Attribute.Component<'pricing.cta', false>;
     featureComparison: Schema.Attribute.Component<
       'pricing.feature-comparison',
       false

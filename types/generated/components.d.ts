@@ -852,6 +852,19 @@ export interface PricingComparisons extends Struct.ComponentSchema {
   attributes: {};
 }
 
+export interface PricingCta extends Struct.ComponentSchema {
+  collectionName: 'components_pricing_ctas';
+  info: {
+    displayName: 'CTA';
+  };
+  attributes: {
+    buttons: Schema.Attribute.Component<'hero.hero-buttons', false>;
+    description: Schema.Attribute.String;
+    heading: Schema.Attribute.String;
+    SubHeading: Schema.Attribute.String;
+  };
+}
+
 export interface PricingFeatureComparison extends Struct.ComponentSchema {
   collectionName: 'components_pricing_feature_comparisons';
   info: {
@@ -866,6 +879,17 @@ export interface PricingFeatureComparison extends Struct.ComponentSchema {
   };
 }
 
+export interface PricingPricingGrid extends Struct.ComponentSchema {
+  collectionName: 'components_pricing_pricing_grids';
+  info: {
+    displayName: 'pricingGrid';
+  };
+  attributes: {
+    blockHeading: Schema.Attribute.Component<'common.block-heading', false>;
+    tableGrid: Schema.Attribute.Component<'pricing.table-grid', true>;
+  };
+}
+
 export interface PricingStarter extends Struct.ComponentSchema {
   collectionName: 'components_pricing_starters';
   info: {
@@ -874,6 +898,21 @@ export interface PricingStarter extends Struct.ComponentSchema {
   attributes: {
     provided: Schema.Attribute.Boolean;
     text: Schema.Attribute.String;
+  };
+}
+
+export interface PricingTableGrid extends Struct.ComponentSchema {
+  collectionName: 'components_pricing_table_grids';
+  info: {
+    displayName: 'tableGrid';
+  };
+  attributes: {
+    bottomText: Schema.Attribute.String;
+    bottomTextValue: Schema.Attribute.String;
+    name: Schema.Attribute.String;
+    tableBottomText: Schema.Attribute.String;
+    topText: Schema.Attribute.String;
+    topTextValue: Schema.Attribute.String;
   };
 }
 
@@ -1044,8 +1083,11 @@ declare module '@strapi/strapi' {
       'pricing.cli-routes-table': PricingCliRoutesTable;
       'pricing.comparision-table': PricingComparisionTable;
       'pricing.comparisons': PricingComparisons;
+      'pricing.cta': PricingCta;
       'pricing.feature-comparison': PricingFeatureComparison;
+      'pricing.pricing-grid': PricingPricingGrid;
       'pricing.starter': PricingStarter;
+      'pricing.table-grid': PricingTableGrid;
       'shared.media': SharedMedia;
       'shared.quote': SharedQuote;
       'shared.rich-text': SharedRichText;

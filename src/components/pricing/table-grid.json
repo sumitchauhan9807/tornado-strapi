@@ -1,0 +1,28 @@
+{
+  "collectionName": "components_pricing_table_grids",
+  "info": {
+    "displayName": "tableGrid"
+  },
+  "options": {},
+  "attributes": {
+    "name": {
+      "type": "string"
+    },
+    "topText": {
+      "type": "string"
+    },
+    "topTextValue": {
+      "type": "string"
+    },
+    "bottomText": {
+      "type": "string"
+    },
+    "bottomTextValue": {
+      "type": "string"
+    },
+    "tableBottomText": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}
