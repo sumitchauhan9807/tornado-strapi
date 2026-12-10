@@ -14,7 +14,7 @@
     "hero": {
       "type": "component",
       "component": "hero.hero1",
-      "repeatable": true
+      "repeatable": false
     },
     "pbxPlans": {
       "type": "component",

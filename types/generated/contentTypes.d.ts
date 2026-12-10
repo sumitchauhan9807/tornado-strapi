@@ -960,7 +960,7 @@ export interface ApiTestTest extends Struct.SingleTypeSchema {
       'pricing.feature-comparison',
       false
     >;
-    hero: Schema.Attribute.Component<'hero.hero1', true>;
+    hero: Schema.Attribute.Component<'hero.hero1', false>;
     locale: Schema.Attribute.String & Schema.Attribute.Private;
     localizations: Schema.Attribute.Relation<'oneToMany', 'api::test.test'> &
       Schema.Attribute.Private;
