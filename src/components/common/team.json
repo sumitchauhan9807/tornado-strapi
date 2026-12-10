@@ -1,0 +1,20 @@
+{
+  "collectionName": "components_common_teams",
+  "info": {
+    "displayName": "Team"
+  },
+  "options": {},
+  "attributes": {
+    "blockHeading": {
+      "type": "component",
+      "component": "common.block-heading",
+      "repeatable": false
+    },
+    "teamMembers": {
+      "type": "component",
+      "component": "common.team-members",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}

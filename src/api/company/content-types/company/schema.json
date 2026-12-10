@@ -25,7 +25,9 @@
         "common.services-lists-1",
         "common.description-lists-basic",
         "common.faq",
-        "common.contact-form"
+        "common.contact-form",
+        "common.team",
+        "common.details-card"
       ]
     }
   }

@@ -23,6 +23,17 @@ export interface CommonButton extends Struct.ComponentSchema {
   };
 }
 
+export interface CommonCardInfo extends Struct.ComponentSchema {
+  collectionName: 'components_common_card_infos';
+  info: {
+    displayName: 'Card Info';
+  };
+  attributes: {
+    info: Schema.Attribute.String;
+    title: Schema.Attribute.String;
+  };
+}
+
 export interface CommonCities extends Struct.ComponentSchema {
   collectionName: 'components_common_cities';
   info: {
@@ -97,6 +108,17 @@ export interface CommonDescriptionListsBasic extends Struct.ComponentSchema {
   };
 }
 
+export interface CommonDetailsCard extends Struct.ComponentSchema {
+  collectionName: 'components_common_details_cards';
+  info: {
+    displayName: 'Details Card';
+  };
+  attributes: {
+    cardInfo: Schema.Attribute.Component<'common.card-info', true>;
+    heading: Schema.Attribute.String;
+  };
+}
+
 export interface CommonFaq extends Struct.ComponentSchema {
   collectionName: 'components_common_faqs';
   info: {
@@ -104,6 +126,7 @@ export interface CommonFaq extends Struct.ComponentSchema {
   };
   attributes: {
     blockHeading: Schema.Attribute.Component<'common.block-heading', false>;
+    is_open: Schema.Attribute.Boolean & Schema.Attribute.DefaultTo<false>;
     qna: Schema.Attribute.Component<'common.qna', true>;
   };
 }
@@ -177,6 +200,30 @@ export interface CommonSimpleLists extends Struct.ComponentSchema {
   };
   attributes: {
     text: Schema.Attribute.String;
+  };
+}
+
+export interface CommonTeam extends Struct.ComponentSchema {
+  collectionName: 'components_common_teams';
+  info: {
+    displayName: 'Team';
+  };
+  attributes: {
+    blockHeading: Schema.Attribute.Component<'common.block-heading', false>;
+    teamMembers: Schema.Attribute.Component<'common.team-members', true>;
+  };
+}
+
+export interface CommonTeamMembers extends Struct.ComponentSchema {
+  collectionName: 'components_common_team_members';
+  info: {
+    displayName: 'Team Members';
+  };
+  attributes: {
+    description: Schema.Attribute.String;
+    designation: Schema.Attribute.String;
+    image: Schema.Attribute.Media<'images' | 'files' | 'videos' | 'audios'>;
+    name: Schema.Attribute.String;
   };
 }
 
@@ -1024,18 +1071,22 @@ declare module '@strapi/strapi' {
     export interface ComponentSchemas {
       'common.block-heading': CommonBlockHeading;
       'common.button': CommonButton;
+      'common.card-info': CommonCardInfo;
       'common.cities': CommonCities;
       'common.contact-form': CommonContactForm;
       'common.counter-item': CommonCounterItem;
       'common.counter-up': CommonCounterUp;
       'common.countries-section': CommonCountriesSection;
       'common.description-lists-basic': CommonDescriptionListsBasic;
+      'common.details-card': CommonDetailsCard;
       'common.faq': CommonFaq;
       'common.logo': CommonLogo;
       'common.qna': CommonQna;
       'common.service-description': CommonServiceDescription;
       'common.services-lists-1': CommonServicesLists1;
       'common.simple-lists': CommonSimpleLists;
+      'common.team': CommonTeam;
+      'common.team-members': CommonTeamMembers;
       'footer.company-information': FooterCompanyInformation;
       'footer.countries': FooterCountries;
       'footer.countries-section': FooterCountriesSection;

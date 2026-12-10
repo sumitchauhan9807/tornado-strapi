@@ -1,0 +1,18 @@
+{
+  "collectionName": "components_common_details_cards",
+  "info": {
+    "displayName": "Details Card"
+  },
+  "options": {},
+  "attributes": {
+    "heading": {
+      "type": "string"
+    },
+    "cardInfo": {
+      "type": "component",
+      "component": "common.card-info",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}
