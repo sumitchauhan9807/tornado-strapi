@@ -8,7 +8,7 @@
     "button": {
       "type": "component",
       "component": "common.button",
-      "repeatable": false
+      "repeatable": true
     }
   },
   "config": {}

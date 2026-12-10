@@ -589,7 +589,7 @@ export interface HeroHeroButtons extends Struct.ComponentSchema {
     displayName: 'Hero Buttons';
   };
   attributes: {
-    button: Schema.Attribute.Component<'common.button', false>;
+    button: Schema.Attribute.Component<'common.button', true>;
   };
 }
 
