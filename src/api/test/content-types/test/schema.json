@@ -16,9 +16,19 @@
       "component": "hero.hero1",
       "repeatable": false
     },
+    "cta1": {
+      "type": "component",
+      "component": "pricing.cta",
+      "repeatable": false
+    },
     "pbxPlans": {
       "type": "component",
       "component": "pbx-plans.pbx-plans-component",
+      "repeatable": false
+    },
+    "cta2": {
+      "type": "component",
+      "component": "pricing.cta",
       "repeatable": false
     },
     "featureComparison": {
@@ -26,14 +36,14 @@
       "component": "pricing.feature-comparison",
       "repeatable": false
     },
-    "cta": {
-      "type": "component",
-      "component": "pricing.cta",
-      "repeatable": false
-    },
     "cliRoutes": {
       "type": "component",
       "component": "pricing.cli-routes",
+      "repeatable": false
+    },
+    "cta": {
+      "type": "component",
+      "component": "pricing.cta",
       "repeatable": false
     },
     "content": {

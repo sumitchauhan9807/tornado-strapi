@@ -956,6 +956,8 @@ export interface ApiTestTest extends Struct.SingleTypeSchema {
     createdBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
       Schema.Attribute.Private;
     cta: Schema.Attribute.Component<'pricing.cta', false>;
+    cta1: Schema.Attribute.Component<'pricing.cta', false>;
+    cta2: Schema.Attribute.Component<'pricing.cta', false>;
     featureComparison: Schema.Attribute.Component<
       'pricing.feature-comparison',
       false
