@@ -1019,6 +1019,34 @@ export interface ApiTimezoneTimezone extends Struct.CollectionTypeSchema {
   };
 }
 
+export interface ApiVoipGlossaryVoipGlossary extends Struct.SingleTypeSchema {
+  collectionName: 'voip_glossaries';
+  info: {
+    displayName: 'VOIP Glossary';
+    pluralName: 'voip-glossaries';
+    singularName: 'voip-glossary';
+  };
+  options: {
+    draftAndPublish: true;
+  };
+  attributes: {
+    content: Schema.Attribute.JSON;
+    createdAt: Schema.Attribute.DateTime;
+    createdBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
+      Schema.Attribute.Private;
+    locale: Schema.Attribute.String & Schema.Attribute.Private;
+    localizations: Schema.Attribute.Relation<
+      'oneToMany',
+      'api::voip-glossary.voip-glossary'
+    > &
+      Schema.Attribute.Private;
+    publishedAt: Schema.Attribute.DateTime;
+    updatedAt: Schema.Attribute.DateTime;
+    updatedBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
+      Schema.Attribute.Private;
+  };
+}
+
 export interface PluginContentReleasesRelease
   extends Struct.CollectionTypeSchema {
   collectionName: 'strapi_releases';
@@ -1546,6 +1574,7 @@ declare module '@strapi/strapi' {
       'api::product.product': ApiProductProduct;
       'api::test.test': ApiTestTest;
       'api::timezone.timezone': ApiTimezoneTimezone;
+      'api::voip-glossary.voip-glossary': ApiVoipGlossaryVoipGlossary;
       'plugin::content-releases.release': PluginContentReleasesRelease;
       'plugin::content-releases.release-action': PluginContentReleasesReleaseAction;
       'plugin::i18n.locale': PluginI18NLocale;

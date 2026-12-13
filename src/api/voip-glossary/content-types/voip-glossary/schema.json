@@ -1,0 +1,18 @@
+{
+  "kind": "singleType",
+  "collectionName": "voip_glossaries",
+  "info": {
+    "singularName": "voip-glossary",
+    "pluralName": "voip-glossaries",
+    "displayName": "VOIP Glossary"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "content": {
+      "type": "json"
+    }
+  }
+}
