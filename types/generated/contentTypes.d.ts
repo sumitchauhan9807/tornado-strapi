@@ -1030,6 +1030,7 @@ export interface ApiVoipGlossaryVoipGlossary extends Struct.SingleTypeSchema {
     draftAndPublish: true;
   };
   attributes: {
+    blockHeading: Schema.Attribute.Component<'common.block-heading', false>;
     content: Schema.Attribute.JSON;
     createdAt: Schema.Attribute.DateTime;
     createdBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &

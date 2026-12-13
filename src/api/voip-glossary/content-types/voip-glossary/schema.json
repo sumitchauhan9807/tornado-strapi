@@ -13,6 +13,11 @@
   "attributes": {
     "content": {
       "type": "json"
+    },
+    "blockHeading": {
+      "type": "component",
+      "component": "common.block-heading",
+      "repeatable": false
     }
   }
 }
