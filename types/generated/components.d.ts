@@ -326,7 +326,6 @@ export interface FooterMain extends Struct.ComponentSchema {
     displayName: 'main';
   };
   attributes: {
-    address: Schema.Attribute.Blocks;
     companyAddresses: Schema.Attribute.Component<
       'footer.company-addresses',
       true

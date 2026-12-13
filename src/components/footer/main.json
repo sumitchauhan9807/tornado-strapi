@@ -8,9 +8,6 @@
     "heading": {
       "type": "string"
     },
-    "address": {
-      "type": "blocks"
-    },
     "companyAddresses": {
       "type": "component",
       "component": "footer.company-addresses",
