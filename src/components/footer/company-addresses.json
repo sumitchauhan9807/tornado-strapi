@@ -1,0 +1,13 @@
+{
+  "collectionName": "components_footer_company_addresses",
+  "info": {
+    "displayName": "companyAddresses"
+  },
+  "options": {},
+  "attributes": {
+    "address": {
+      "type": "blocks"
+    }
+  },
+  "config": {}
+}

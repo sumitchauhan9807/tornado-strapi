@@ -251,6 +251,16 @@ export interface CommonTeamMembers extends Struct.ComponentSchema {
   };
 }
 
+export interface FooterCompanyAddresses extends Struct.ComponentSchema {
+  collectionName: 'components_footer_company_addresses';
+  info: {
+    displayName: 'companyAddresses';
+  };
+  attributes: {
+    address: Schema.Attribute.Blocks;
+  };
+}
+
 export interface FooterCompanyInformation extends Struct.ComponentSchema {
   collectionName: 'components_footer_company_informations';
   info: {
@@ -317,6 +327,10 @@ export interface FooterMain extends Struct.ComponentSchema {
   };
   attributes: {
     address: Schema.Attribute.Blocks;
+    companyAddresses: Schema.Attribute.Component<
+      'footer.company-addresses',
+      true
+    >;
     heading: Schema.Attribute.String;
   };
 }
@@ -1155,6 +1169,7 @@ declare module '@strapi/strapi' {
       'common.simple-lists': CommonSimpleLists;
       'common.team': CommonTeam;
       'common.team-members': CommonTeamMembers;
+      'footer.company-addresses': FooterCompanyAddresses;
       'footer.company-information': FooterCompanyInformation;
       'footer.countries': FooterCountries;
       'footer.countries-section': FooterCountriesSection;
