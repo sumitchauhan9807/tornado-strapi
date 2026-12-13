@@ -1,0 +1,16 @@
+{
+  "collectionName": "components_testimonials_testimonial_stats",
+  "info": {
+    "displayName": "testimonialStats"
+  },
+  "options": {},
+  "attributes": {
+    "value": {
+      "type": "string"
+    },
+    "text": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

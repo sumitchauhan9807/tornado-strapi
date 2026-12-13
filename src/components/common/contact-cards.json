@@ -1,0 +1,22 @@
+{
+  "collectionName": "components_common_contact_cards",
+  "info": {
+    "displayName": "contactCards"
+  },
+  "options": {},
+  "attributes": {
+    "svg": {
+      "type": "text"
+    },
+    "heading": {
+      "type": "string"
+    },
+    "number": {
+      "type": "string"
+    },
+    "text": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

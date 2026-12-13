@@ -1,0 +1,27 @@
+{
+  "collectionName": "components_testimonials_testimonial_data",
+  "info": {
+    "displayName": "testimonialData"
+  },
+  "options": {},
+  "attributes": {
+    "preHeading": {
+      "type": "string"
+    },
+    "heading": {
+      "type": "string"
+    },
+    "description": {
+      "type": "string"
+    },
+    "user": {
+      "type": "string"
+    },
+    "testimonialStats": {
+      "type": "component",
+      "component": "testimonials.testimonial-stats",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}

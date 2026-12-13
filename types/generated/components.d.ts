@@ -46,6 +46,30 @@ export interface CommonCities extends Struct.ComponentSchema {
   };
 }
 
+export interface CommonContact extends Struct.ComponentSchema {
+  collectionName: 'components_common_contacts';
+  info: {
+    displayName: 'Contact';
+  };
+  attributes: {
+    blockHeading: Schema.Attribute.Component<'common.block-heading', false>;
+    contactCards: Schema.Attribute.Component<'common.contact-cards', true>;
+  };
+}
+
+export interface CommonContactCards extends Struct.ComponentSchema {
+  collectionName: 'components_common_contact_cards';
+  info: {
+    displayName: 'contactCards';
+  };
+  attributes: {
+    heading: Schema.Attribute.String;
+    number: Schema.Attribute.String;
+    svg: Schema.Attribute.Text;
+    text: Schema.Attribute.String;
+  };
+}
+
 export interface CommonContactForm extends Struct.ComponentSchema {
   collectionName: 'components_common_contact_forms';
   info: {
@@ -1025,6 +1049,48 @@ export interface SharedSlider extends Struct.ComponentSchema {
   };
 }
 
+export interface TestimonialsTestimonialData extends Struct.ComponentSchema {
+  collectionName: 'components_testimonials_testimonial_data';
+  info: {
+    displayName: 'testimonialData';
+  };
+  attributes: {
+    description: Schema.Attribute.String;
+    heading: Schema.Attribute.String;
+    preHeading: Schema.Attribute.String;
+    testimonialStats: Schema.Attribute.Component<
+      'testimonials.testimonial-stats',
+      true
+    >;
+    user: Schema.Attribute.String;
+  };
+}
+
+export interface TestimonialsTestimonialStats extends Struct.ComponentSchema {
+  collectionName: 'components_testimonials_testimonial_stats';
+  info: {
+    displayName: 'testimonialStats';
+  };
+  attributes: {
+    text: Schema.Attribute.String;
+    value: Schema.Attribute.String;
+  };
+}
+
+export interface TestimonialsTestimonials extends Struct.ComponentSchema {
+  collectionName: 'components_testimonials_testimonials';
+  info: {
+    displayName: 'Testimonials';
+  };
+  attributes: {
+    blockHeading: Schema.Attribute.Component<'common.block-heading', false>;
+    testimonialData: Schema.Attribute.Component<
+      'testimonials.testimonial-data',
+      true
+    >;
+  };
+}
+
 export interface TimezoneSchedule extends Struct.ComponentSchema {
   collectionName: 'components_timezone_schedules';
   info: {
@@ -1073,6 +1139,8 @@ declare module '@strapi/strapi' {
       'common.button': CommonButton;
       'common.card-info': CommonCardInfo;
       'common.cities': CommonCities;
+      'common.contact': CommonContact;
+      'common.contact-cards': CommonContactCards;
       'common.contact-form': CommonContactForm;
       'common.counter-item': CommonCounterItem;
       'common.counter-up': CommonCounterUp;
@@ -1144,6 +1212,9 @@ declare module '@strapi/strapi' {
       'shared.rich-text': SharedRichText;
       'shared.seo': SharedSeo;
       'shared.slider': SharedSlider;
+      'testimonials.testimonial-data': TestimonialsTestimonialData;
+      'testimonials.testimonial-stats': TestimonialsTestimonialStats;
+      'testimonials.testimonials': TestimonialsTestimonials;
       'timezone.schedule': TimezoneSchedule;
       'timezone.working-schedule': TimezoneWorkingSchedule;
     }
