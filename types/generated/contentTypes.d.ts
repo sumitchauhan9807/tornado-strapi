@@ -637,6 +637,7 @@ export interface ApiCompanyCompany extends Struct.CollectionTypeSchema {
         'common.team',
         'common.details-card',
         'testimonials.testimonials',
+        'common.contact',
       ]
     >;
     createdAt: Schema.Attribute.DateTime;

@@ -28,7 +28,8 @@
         "common.contact-form",
         "common.team",
         "common.details-card",
-        "testimonials.testimonials"
+        "testimonials.testimonials",
+        "common.contact"
       ]
     }
   }
