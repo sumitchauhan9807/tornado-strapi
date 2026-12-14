@@ -89,7 +89,7 @@ export interface CommonContactNumbers extends Struct.ComponentSchema {
     displayName: 'contactNumbers';
   };
   attributes: {
-    flag: Schema.Attribute.String;
+    flag: Schema.Attribute.Media<'images' | 'files' | 'videos' | 'audios'>;
     number: Schema.Attribute.String;
   };
 }
