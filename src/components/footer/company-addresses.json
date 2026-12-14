@@ -7,6 +7,11 @@
   "attributes": {
     "address": {
       "type": "blocks"
+    },
+    "contactNumbers": {
+      "type": "component",
+      "component": "common.contact-numbers",
+      "repeatable": true
     }
   },
   "config": {}

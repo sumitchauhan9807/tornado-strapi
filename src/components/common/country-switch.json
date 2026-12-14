@@ -1,0 +1,16 @@
+{
+  "collectionName": "components_common_country_switches",
+  "info": {
+    "displayName": "countrySwitch"
+  },
+  "options": {},
+  "attributes": {
+    "flag": {
+      "type": "string"
+    },
+    "name": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

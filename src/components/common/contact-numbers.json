@@ -1,0 +1,16 @@
+{
+  "collectionName": "components_common_contact_numbers",
+  "info": {
+    "displayName": "contactNumbers"
+  },
+  "options": {},
+  "attributes": {
+    "number": {
+      "type": "string"
+    },
+    "flag": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

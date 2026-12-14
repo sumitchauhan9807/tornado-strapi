@@ -83,6 +83,17 @@ export interface CommonContactForm extends Struct.ComponentSchema {
   };
 }
 
+export interface CommonContactNumbers extends Struct.ComponentSchema {
+  collectionName: 'components_common_contact_numbers';
+  info: {
+    displayName: 'contactNumbers';
+  };
+  attributes: {
+    flag: Schema.Attribute.String;
+    number: Schema.Attribute.String;
+  };
+}
+
 export interface CommonCounterItem extends Struct.ComponentSchema {
   collectionName: 'components_common_counter_items';
   info: {
@@ -117,6 +128,17 @@ export interface CommonCountriesSection extends Struct.ComponentSchema {
     blockHeading: Schema.Attribute.Component<'common.block-heading', false>;
     countries: Schema.Attribute.Relation<'oneToMany', 'api::country.country'>;
     subText: Schema.Attribute.String;
+  };
+}
+
+export interface CommonCountrySwitch extends Struct.ComponentSchema {
+  collectionName: 'components_common_country_switches';
+  info: {
+    displayName: 'countrySwitch';
+  };
+  attributes: {
+    flag: Schema.Attribute.String;
+    name: Schema.Attribute.String;
   };
 }
 
@@ -258,6 +280,7 @@ export interface FooterCompanyAddresses extends Struct.ComponentSchema {
   };
   attributes: {
     address: Schema.Attribute.Blocks;
+    contactNumbers: Schema.Attribute.Component<'common.contact-numbers', true>;
   };
 }
 
@@ -810,6 +833,7 @@ export interface NavigationPreHeader extends Struct.ComponentSchema {
     displayName: 'Pre Header';
   };
   attributes: {
+    countrySwitch: Schema.Attribute.Component<'common.country-switch', true>;
     leftText1: Schema.Attribute.String;
     leftText2: Schema.Attribute.String;
     leftText3: Schema.Attribute.String;
@@ -1155,9 +1179,11 @@ declare module '@strapi/strapi' {
       'common.contact': CommonContact;
       'common.contact-cards': CommonContactCards;
       'common.contact-form': CommonContactForm;
+      'common.contact-numbers': CommonContactNumbers;
       'common.counter-item': CommonCounterItem;
       'common.counter-up': CommonCounterUp;
       'common.countries-section': CommonCountriesSection;
+      'common.country-switch': CommonCountrySwitch;
       'common.description-lists-basic': CommonDescriptionListsBasic;
       'common.details-card': CommonDetailsCard;
       'common.faq': CommonFaq;

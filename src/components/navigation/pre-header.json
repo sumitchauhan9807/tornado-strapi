@@ -16,6 +16,11 @@
     },
     "leftText3": {
       "type": "string"
+    },
+    "countrySwitch": {
+      "type": "component",
+      "component": "common.country-switch",
+      "repeatable": true
     }
   },
   "config": {}
